@@ -1,6 +1,7 @@
 {
     "manufacturer": "LLLKST",
     "keyboard_name": "PetruziaMini",
+    "debounce": 15,
     "maintainer": "LLLKST",
     "development_board": "promicro",
     "diode_direction": "COL2ROW",
@@ -9,7 +10,8 @@
         "extrakey": true,
         "mousekey": true,
         "nkro": true,
-        "rgblight": true
+        "rgblight": false,
+        "via": true
     },
     "matrix_pins": {
         "cols": ["D7", "C6", "D4", "D0", "D1", "F4", "F5", "F6", "F7", "B1"],
