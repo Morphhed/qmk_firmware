@@ -1,6 +1,2 @@
 #pragma once
-#undef VENDOR_ID
-#define VENDOR_ID 0x6767
-#undef PRODUCT_ID
-#define PRODUCT_ID 0x0000
 #define DYNAMIC_KEYMAP_LAYER_COUNT 10
