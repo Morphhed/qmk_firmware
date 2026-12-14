@@ -1,0 +1,28 @@
+name: Build QMK Firmware
+on:
+  workflow_dispatch:
+    inputs:
+      keyboard:
+        description: 'Keyboard name'
+        required: true
+        default: 'handwired/petruziamini'
+      keymap:
+        description: 'Keymap name'
+        required: true
+        default: 'default'
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    container: ghcr.io/qmk/qmk_cli
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+      - name: Compile firmware
+        run: qmk compile -kb ${{ github.event.inputs.keyboard }} -km ${{ github.event.inputs.keymap }}
+      - name: Upload firmware
+        uses: actions/upload-artifact@v4
+        with:
+          name: firmware
+          path: '*.hex'
