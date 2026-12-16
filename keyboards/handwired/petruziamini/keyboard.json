@@ -1,7 +1,7 @@
 {
     "manufacturer": "LLLKST",
     "keyboard_name": "PetruziaMini",
-    "debounce": 11,
+    "debounce": 10,
     "maintainer": "LLLKST",
     "development_board": "promicro",
     "diode_direction": "COL2ROW",
